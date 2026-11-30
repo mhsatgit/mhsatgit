@@ -153,7 +153,7 @@ I'm **Mohamed Hashin**, a Computer Science undergraduate with a strong interest 
       </p>
       <p>
         <strong>Tech:</strong> Kotlin, Android SensorManager,
-        Node.js, Canvas, ADB
+        Node.js, Canvas, ADB<br>&nbsp;
       </p>
       <a href="https://github.com/mhsatgit/compasslink">
         <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
@@ -171,7 +171,7 @@ I'm **Mohamed Hashin**, a Computer Science undergraduate with a strong interest 
       </p>
       <p>
         <strong>Tech:</strong> Next.js, FastAPI, Python,
-        Scikit-learn, Random Forest, Fairlearn
+        Scikit-learn, Random Forest, Fairlearn<br>&nbsp;
       </p>
       <a href="https://github.com/mhsatgit/fairscore">
         <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
