@@ -139,9 +139,6 @@ I'm **Mohamed Hashin**, a Computer Science undergraduate with a strong interest 
         <strong>Tech:</strong> Python, FastAPI, Kotlin,
         Jetpack Compose, WebSockets, Win32 API
       </p>
-      <a href="https://github.com/mhsatgit/cursorly">
-        <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
-      </a>
     </td>
     <td width="50%" valign="top">
       <h3>📱 CompassLink</h3>
@@ -153,8 +150,17 @@ I'm **Mohamed Hashin**, a Computer Science undergraduate with a strong interest 
       </p>
       <p>
         <strong>Tech:</strong> Kotlin, Android SensorManager,
-        Node.js, Canvas, ADB<br>&nbsp;
+        Node.js, Canvas, ADB
       </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mhsatgit/cursorly">
+        <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/mhsatgit/compasslink">
         <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
       </a>
@@ -171,14 +177,8 @@ I'm **Mohamed Hashin**, a Computer Science undergraduate with a strong interest 
       </p>
       <p>
         <strong>Tech:</strong> Next.js, FastAPI, Python,
-        Scikit-learn, Random Forest, Fairlearn<br>&nbsp;
+        Scikit-learn, Random Forest, Fairlearn
       </p>
-      <a href="https://github.com/mhsatgit/fairscore">
-        <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
-      </a>
-      <a href="https://mhsatgit.github.io/fairscore/">
-        <img src="https://img.shields.io/badge/Live_Demo-8B1E2D?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" />
-      </a>
     </td>
     <td width="50%" valign="top">
       <h3>⌚ SmartWatch UI Replica</h3>
@@ -191,6 +191,18 @@ I'm **Mohamed Hashin**, a Computer Science undergraduate with a strong interest 
       <p>
         <strong>Tech:</strong> React, TypeScript, Vite, CSS, SVG
       </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mhsatgit/fairscore">
+        <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
+      </a>
+      <a href="https://mhsatgit.github.io/fairscore/">
+        <img src="https://img.shields.io/badge/Live_Demo-8B1E2D?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/mhsatgit/smartwatch">
         <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
       </a>
