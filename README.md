@@ -122,7 +122,7 @@ I'm **Mohamed Hashin**, a Computer Science undergraduate with a strong interest 
 
 <h2>
   🚀 Featured Projects
-  <a href="https://mhsatgit.github.io/#projects">
+  <a href="https://mhsatgit.github.io/projects">
     <img align="right" src="https://img.shields.io/badge/Explore_All_Projects-8B1E2D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore all projects" />
   </a>
 </h2>
