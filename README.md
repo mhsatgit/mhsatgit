@@ -1,9 +1,11 @@
 <div align="center">
+  <a href = "https://mhsatgit.github.io">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:09090B,35:161616,65:34131B,100:6E1A28&text=Mohamed%20Hashin&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Applied%20AI&descAlignY=58&descSize=15&animation=fadeIn"
     width="100%"
     alt="Mohamed Hashin profile banner"
   />
+  </a>
   <br>
   <h3>Building software. Exploring systems. Solving real problems.</h3>
 
