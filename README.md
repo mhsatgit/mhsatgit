@@ -28,7 +28,7 @@
 
 <h2>
   👨‍💻 About Me
-  <a href="https://mhsatgit.github.io/#about">
+  <a href="https://mhsatgit.github.io/journey">
     <img align="right" src="https://img.shields.io/badge/View_Portfolio-8B1E2D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Portfolio" />
   </a>
 </h2>
