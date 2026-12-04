@@ -232,11 +232,7 @@ I'm **Mohamed Hashin**, a Computer Science undergraduate with a strong interest 
     src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mhsatgit&theme=github_dark"
     alt="GitHub statistics"
   />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhsatgit&layout=compact&theme=transparent&hide_border=true&title_color=E85D6A&text_color=9CA3AF&langs_count=6"
-    alt="Most used languages"
-  />
+
 </div>
 
 <div align="center">
