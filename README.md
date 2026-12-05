@@ -223,29 +223,6 @@ I'm **Mohamed Hashin**, a Computer Science undergraduate with a strong interest 
 - Cloud Computing & CI/CD Automation
 - Applied Machine Learning & Explainable AI
 
-
-## 📊 GitHub Overview
-
-<div align="center">
-  <img
-    height="165"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mhsatgit&theme=github_dark"
-    alt="GitHub statistics"
-  />
-
-</div>
-
-<div align="center">
-  <a href="https://mhsatgit.github.io/">
-    <img
-      src="https://streak-stats.demolab.com?user=mhsatgit&theme=transparent&hide_border=true&ring=E85D6A&fire=E85D6A&currStreakLabel=E85D6A&sideLabels=9CA3AF&dates=9CA3AF&currStreakNum=E85D6A&sideNums=9CA3AF"
-      alt="GitHub contribution streak"
-      title="Visit my portfolio"
-    />
-  </a>
-</div>
-
-
 ---
 
 <div align="center">
